@@ -34,12 +34,17 @@ Visualizações são exibições acumuladas e não devem ser descritas como pess
 
 Valores são sugestões iniciais de negociação e podem ser alterados.
 
-## Fotos e vídeos reais
-Os blocos de portfólio e fotos da página são marcadores temporários. Quando a Duda enviar os arquivos:
-1. Selecionar imagens e vídeos com autorização para publicação.
-2. Otimizar dimensões e compressão para web.
-3. Adicionar os arquivos em `assets/`.
-4. Substituir os blocos temporários por materiais reais com textos alternativos.
+## Fotos e vídeos
+Os materiais enviados foram organizados na pasta `assets/` e já estão integrados à página:
+- `IMG-20261209-WA0155.jpg`
+- `IMG-20261212-WA0015.jpg`
+- `IMG-20261212-WA0016.jpg`
+- `IMG-20261212-WA0017.jpg`
+- `IMG-20261212-WA0018.jpg`
+- `IMG-20261212-WA0019.jpg`
+- `IMG_2917.MP4`
+
+As fotografias são usadas na apresentação e na galeria. O vídeo está incorporado com controles de reprodução. Para novos materiais, manter os arquivos dentro de `assets/`, usar nomes simples e atualizar a galeria com texto alternativo. Recomenda-se comprimir vídeos grandes antes de novos uploads para melhorar o carregamento em redes móveis.
 
 ## Publicação
 Para publicar pelo GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root).
