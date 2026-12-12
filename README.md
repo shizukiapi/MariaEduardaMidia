@@ -12,7 +12,7 @@ Paleta editorial em creme, nude, vinho e rosa queimado, com tipografia serifada 
 
 ## Dados publicados
 Dados informados a partir de capturas do Instagram Insights:
-- 607 seguidores.
+- 619 seguidores (atualização de 12/12/2026, conforme captura do perfil).
 - 17.987 visualizações totais no período de 30 dias mostrado.
 - 682 visualizadores.
 - 80,9% mulheres e 19,1% homens.
